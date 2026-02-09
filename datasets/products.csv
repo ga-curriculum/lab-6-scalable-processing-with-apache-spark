@@ -1,0 +1,16 @@
+product_id,product_name,category,subcategory,unit_price,cost_price,supplier_id,is_active,created_at
+PROD001,Wireless Headphones,Electronics,Audio,89.99,45.00,SUP001,true,2023-01-15
+PROD002,USB-C Charging Cable,Electronics,Accessories,19.99,8.00,SUP002,true,2023-02-01
+PROD003,Laptop Stand,Electronics,Accessories,49.99,22.00,SUP001,true,2023-02-15
+PROD004,Mechanical Keyboard,Electronics,Input Devices,129.99,65.00,SUP003,true,2023-03-01
+PROD005,Wireless Mouse,Electronics,Input Devices,39.99,18.00,SUP003,true,2023-03-15
+PROD006,Monitor Light Bar,Electronics,Lighting,59.99,28.00,SUP002,true,2023-04-01
+PROD007,Webcam HD,Electronics,Video,79.99,38.00,SUP001,true,2023-04-15
+PROD008,Desk Organizer,Office,Storage,29.99,12.00,SUP004,true,2023-05-01
+PROD009,Ergonomic Chair,Furniture,Seating,299.99,150.00,SUP005,true,2023-05-15
+PROD010,Standing Desk,Furniture,Desks,449.99,225.00,SUP005,true,2023-06-01
+PROD011,Noise-Canceling Earbuds,Electronics,Audio,149.99,72.00,SUP001,true,2023-06-15
+PROD012,Portable Charger,Electronics,Power,34.99,15.00,SUP002,true,2023-07-01
+PROD013,Cable Management Kit,Office,Organization,24.99,10.00,SUP004,false,2023-07-15
+PROD014,Monitor Arm,Electronics,Accessories,89.99,42.00,SUP002,true,2023-08-01
+PROD015,Desk Pad,Office,Accessories,19.99,7.00,SUP004,true,2023-08-15

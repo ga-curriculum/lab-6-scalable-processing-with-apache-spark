@@ -1,0 +1,10 @@
+# Requirements for Lab 06: Building Scalable Pipelines with Apache Spark
+# 
+# Prerequisites:
+# - Java 8 or 11 must be installed
+# - JAVA_HOME environment variable must be set
+
+pyspark>=3.4.0
+pandas>=2.0.0
+pyarrow>=12.0.0
+jupyter>=1.0.0
